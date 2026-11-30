@@ -1,0 +1,26 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Node / Remotion / Build outputs
+node_modules/
+dist/
+build/
+out/
+.cache/
+
+# Large rendered media & local audio
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Env & local secrets
+.env
+.env.local
